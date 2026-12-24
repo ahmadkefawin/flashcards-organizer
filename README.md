@@ -1,5 +1,6 @@
 # FlashCards Organizer
 #### Video Demo:  [video](https://youtu.be/iO_MUo4WA7Q)
+Note: the video shows the version I submitted to CS50. I've since added a delete button to each card.
 #### Description:
 
 FlashCards Organizer is a web application developed as my final project for CS50. The purpose of this project is to help users organize study materials using flashcards. Each flashcard contains a term and its definition, allowing users to keep important information organized in one place and review it while studying.
