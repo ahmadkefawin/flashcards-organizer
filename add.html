@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block title %}
+   Add a Card
+{% endblock %}
+
+{% block main %}
+    <form action="/add" method="post">
+        <div class="mb-3">
+            <input autocomplete="off" autofocus class="form-control mx-auto w-auto" name="term" placeholder="Term" type="text">
+            <input autocomplete="off" autofocus class="form-control mx-auto w-auto" name="definition" placeholder="Definition" type="text">
+        </div>
+        <button class="btn btn-primary" type="submit">Add</button>
+    </form>
+{% endblock %}

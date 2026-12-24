@@ -1,0 +1,15 @@
+# Local database (contains user accounts)
+*.db
+
+# Session files
+flask_session/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and system files
+.env
+.DS_Store
